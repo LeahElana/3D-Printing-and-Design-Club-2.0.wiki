@@ -20,7 +20,7 @@
 * Filament
 
 ### Spring 2021 Projects
-* [Toiletries Box](https://github.com/LeahElana/3D-Printing-and-Design-Club-2.0/wiki/Toletries-Box
+* [Toiletries Box](https://github.com/LeahElana/3D-Printing-and-Design-Club-2.0/wiki/Toletries-Box)
  
 ### 3D Printing Resources  
 * Articles
