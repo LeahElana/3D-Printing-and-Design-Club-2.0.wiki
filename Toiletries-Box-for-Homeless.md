@@ -2,4 +2,4 @@ In the Spring of 2021 Kioko (last name) had an idea to produce toiletry boxes fo
 
 **Initial Designs**
 
-[words you want to display](link)
+[words you want to display](BoxBottom.obj)
